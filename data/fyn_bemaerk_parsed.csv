@@ -89,7 +89,7 @@ Bramgås x Dværggås (hybrid);1
 Bramgås x Rødhalset Gås (hybrid);1
 Brilleand;1
 Brilleterne;1
-Broget Fluesnapper;5
+Broget Fluesnapper;1
 Broget Krage;1
 Brokfugl sp.;500
 Brudeand;1
@@ -104,7 +104,7 @@ Brunirisk;1
 Brushane;20
 Burfugl sp.;1
 Buskrørsanger;1
-Bynkefugl;5
+Bynkefugl;3
 Bynkefugl x Sortstrubet Bynkefugl (hybrid);1
 Bysvale;100
 Bøffeland;1
@@ -165,14 +165,14 @@ Fasan;500
 Finke sp.;1000
 Fiskehejre;25
 Fiskeørn;1
-Fjeldvåge;3
+Fjeldvåge;2
 Fjordterne;5
 Fjordterne/Havterne;25
 Flamingo sp.;1
 Flodsanger;1
 Fluesnapper sp.;5
 Fløjlsand;25
-Fuglekonge;50
+Fuglekonge;25
 Fuglekongesanger;1
 Fyrremejse;1
 Fyrremejse, Nordlig (ssp. borealis);1
@@ -182,7 +182,7 @@ Gransanger x Løvsanger (hybrid);1
 Gransanger, Sibirisk (ssp. tristis);1
 Gransanger, Skandinavisk (ssp. abietinus);25
 Gransanger, Sydlig (ssp. collybita);10
-Gravand;200
+Gravand;100
 Grib sp.;1
 Grå Fluesnapper;3
 Grå Gås sp.;500
@@ -231,8 +231,8 @@ Guldspætte;1
 Gulgrå Værling;1
 Gulirisk;1
 Gulnæbbet Gøg;1
-Gulspurv;50
-Gås sp.;250
+Gulspurv;25
+Gås sp.;1000
 Gåsegrib;1
 Gærdesanger;10
 Gærdesanger, Sibirisk (ssp. blythi);1
@@ -249,9 +249,9 @@ Halsbåndstroldand;1
 Halsbåndstroldand x Troldand (hybrid);1
 Havdykand sp. (Mergini);1000
 Havesanger;10
-Havlit;50
+Havlit;25
 Havterne;25
-Havørn;2
+Havørn;3
 Hedehøg;1
 Hedelærke;1
 Hejre sp.;50
@@ -365,6 +365,7 @@ Krage;200
 Krage, Gråkrage (ssp. cornix);200
 Krage, Sortkrage (ssp. corone);3
 Kragefugl sp.;1000
+Kragegrackel;1
 Krikand;100
 Krikand x Amerikansk Krikand (hybrid);1
 Krikand x Gråand (hybrid);1
@@ -408,6 +409,7 @@ Lille Rørvagtel;1
 Lille Sejler;1
 Lille Skallesluger;10
 Lille Skrigeørn;1
+Lille Skrigeørn x Stor Skrigeørn (hybrid);1
 Lille Skrigeørn/Stor Skrigeørn;1
 Lille Stormsvale;1
 Lille Sultanhøne;1
@@ -453,7 +455,7 @@ Mudderklire;20
 Munk;10
 Munkegrib;1
 Munkeparakit;1
-Mursejler;250
+Mursejler;100
 Musvit;50
 Musvåge;25
 Musvåge, Steppevåge (ssp. vulpinus);1
@@ -500,6 +502,7 @@ Plettet Rørvagtel;1
 Polarlomvie;1
 Pomeransfugl;1
 Pragtfregatfugl;1
+Provencesanger;1
 Prærieløber;1
 Præriemåge;1
 Prærietrane;1
@@ -530,7 +533,7 @@ Rødben;50
 Rødben (ssp. totanus);50
 Rødben, Islandsk (ssp. robusta);20
 Rødbrystet Svale;1
-Rødhals;50
+Rødhals;25
 Rødhalset Gås;1
 Rødhalset Natravn;1
 Rødhalset Ryle;1
@@ -557,7 +560,7 @@ Rødøjet Vireo;1
 Rørdrum;1
 Rørhøg;10
 Rørhøne;10
-Rørsanger;25
+Rørsanger;10
 Rørspurv;20
 Rørvagtel sp.;1
 Rüppells Grib;1
@@ -568,6 +571,7 @@ Sangdrossel;20
 Sangdrossel/Vindrossel;50
 Sanger sp.;100
 Sanglærke;50
+Sangspurv;1
 Sangsvane;200
 Sardinsk Sanger;1
 Savisanger;1
@@ -579,9 +583,9 @@ Sibirisk Allike;1
 Sibirisk Bynkefugl;1
 Sibirisk Bynkefugl (ssp. maurus);1
 Sibirisk Bynkefugl, Bjergbynkefugl (ssp. stejnegeri);1
-Sibirisk Bynkefugl, Kaukasusbynkefugl (ssp. hemprichii);1
-Sibirisk Bynkefugl, Steppebynkefugl (ssp. variegatus);1
-Sibirisk Bynkefugl/Japansk Bynkefugl;1
+Sibirisk Bynkefugl, Kaukasusbynkefugl (ssp. variegatus);1
+Sibirisk Bynkefugl, Steppebynkefugl (ssp. hemprichii);1
+Sibirisk Bynkefugl/Bjergbynkefugl;1
 Sibirisk Hjejle;1
 Sibirisk Jernspurv;1
 Sibirisk Krikand;1
@@ -608,6 +612,7 @@ Skarv, Storskarv (ssp. carbo);1
 Skeand;10
 Skeand x Blåvinget And (hybrid);1
 Skeand x Gråand (hybrid);1
+Skeand x Kaneland (hybrid);1
 Skeand x Knarand (hybrid);1
 Skestork;1
 Skovhornugle;1
@@ -738,10 +743,10 @@ Stribet Græshoppesanger;1
 Stribet Ryle;1
 Stribet Sanger;1
 Stylteløber;1
-Stær;5000
+Stær;1000
 Sule;1
 Sultanhøne;1
-Sumpmejse;10
+Sumpmejse;5
 Sumpmejse/Fyrremejse;5
 Sumpvibe;1
 Svale sp.;500
@@ -749,11 +754,11 @@ Svaleklire;5
 Svane sp.;500
 Svanegås;1
 Svanegås x Grågås (hybrid);1
-Svartbag;50
+Svartbag;25
 Svømmeand sp.;1000
 Sydlig Nattergal;1
 Søkonge;1
-Sølvhejre;1
+Sølvhejre;3
 Sølvmåge;500
 Sølvmåge x Gråmåge (hybrid);1
 Sølvmåge x Kaspisk Måge (hybrid);1
@@ -761,7 +766,7 @@ Sølvmåge x Sildemåge (hybrid);1
 Sølvmåge, Britisk (ssp. argenteus);1
 Sølvmåge, Skandinavisk (ssp. argentatus);500
 Sørgedue;1
-Taffeland;100
+Taffeland;50
 Taffeland x Troldand (hybrid);1
 Tajgafluesnapper;1
 Tajgapiber;1
@@ -794,7 +799,7 @@ Tornirisk;50
 Tornirisk/Bjergirisk;50
 Tornsanger;25
 Tornskade sp.;3
-Trane;3
+Trane;10
 Trane sp.;1
 Trane x Japansk Trane (hybrid);1
 Tredækker;1
@@ -813,7 +818,7 @@ Turkestantornskade;1
 Turteldue;1
 Tyknæbbet Dværgryle;1
 Tyndnæbbet Måge;1
-Tyrkerdue;25
+Tyrkerdue;10
 Tårnfalk;5
 Ugle sp.;3
 Undulat;1

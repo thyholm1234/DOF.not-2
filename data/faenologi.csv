@@ -15,16 +15,17 @@
 05660;Mellemkjove;11-06;31-07
 06540;Lunde;01-04;15-08
 06470;Søkonge;01-04;30-09
+02610;Blå Kærhøg;15-06;11-08
 02900;Fjeldvåge;25-05;31-08
 03090;Dværgfalk;11-06;15-08
 15200;Stor Tornskade;01-05;15-09
 09780;Bjerglærke;25-05;20-09
 13114;Gransanger, Skandinavisk (ssp. abietinus);01-06;20-08
 10480;Silkehale;11-05;10-10
-12010;Vindrossel;01-06;12-09
+12010;Vindrossel;01-06;20-09
 11860;Ringdrossel;25-05;12-09
 10120;Rødstrubet Piber;15-06;15-08
-10135;Skærpiber;20-04;10-07
+10135;Skærpiber;01-05;10-07
 10140;Bjergpiber;15-03;15-10
 16380;Kvækerfinke;01-06;31-08
 16620;Bjergirisk;16-05;01-10
@@ -54,9 +55,9 @@
 05540;Tinksmed;30-09;15-04
 05461;Rødben (ssp. totanus);30-09;10-03
 05450;Sortklire;30-11;15-03
-05480;Hvidklire;30-11;01-03
+05480;Hvidklire;30-11;20-03
 05170;Brushane;30-11;10-03
-05140;Kærløber;21-09;10-05
+05140;Kærløber;04-09;10-05
 05090;Krumnæbbet Ryle;15-10;30-04
 05020;Temmincksryle;30-09;20-04
 05123;Almindelig Ryle, Engryle (ssp. schinzii);31-08;28-03
@@ -68,7 +69,7 @@
 05669;Mellemkjove/Almindelig Kjove;16-12;15-03
 05690;Storkjove;31-12;01-04
 05709;Kjove sp.;16-12;15-03
-06240;Dværgterne;21-09;10-04
+06240;Dværgterne;10-09;10-04
 06060;Rovterne;16-09;15-04
 06270;Sortterne;30-09;20-04
 06289;Moseterne sp.;30-09;20-04
@@ -103,7 +104,7 @@
 09740;Hedelærke;30-11;29-02
 12590;Gulbug;16-09;06-05
 12430;Sivsanger;16-10;10-04
-12500;Kærsanger;25-09;10-05
+12500;Kærsanger;15-09;10-05
 12510;Rørsanger;21-10;20-04
 12380;Savisanger;31-08;15-04
 12360;Græshoppesanger;21-10;20-04

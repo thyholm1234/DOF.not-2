@@ -1,6 +1,6 @@
-// Version: 4.11.26 - 2026-06-05 16.00.28
+// Version: 4.11.36 - 2026-09-04 22.00.02
 // © Christian Vemmelund Helligsø
-const CACHE_NAME = 'dofnot-v4.11.26';
+const CACHE_NAME = 'dofnot-v4.11.36';
 const CORE_ASSETS = [
   '/',
   '/index.html',

@@ -1,4 +1,4 @@
-// Version: 4.11.26 - 2026-06-05 16.00.28
+// Version: 4.11.36 - 2026-09-04 22.00.02
 // © Christian Vemmelund Helligsø
 async function fetchArtsliste() {
   const res = await fetch('data/arter_filter_klassificeret.csv');

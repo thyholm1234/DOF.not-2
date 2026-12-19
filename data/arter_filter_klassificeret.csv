@@ -225,7 +225,7 @@
 2470;Ådselgrib;SU
 2510;Gåsegrib;SU
 2530;[Rüppells Grib];Alm
-2550;[Munkegrib];SU
+2550;Munkegrib;SU
 2559;Grib sp.;SU
 2560;Slangeørn;SU
 2600;Rørhøg;Alm
@@ -597,8 +597,8 @@
 11392;Sibirisk Bynkefugl, Bjergbynkefugl (ssp. stejnegeri);SU
 11393;Sortstrubet Bynkefugl, Atlantisk (ssp. hibernans);Alm
 11394;Sibirisk Bynkefugl (ssp. maurus);SU
-11396;Sibirisk Bynkefugl, Steppebynkefugl (ssp. variegatus);SU
-11397;Sibirisk Bynkefugl, Kaukasusbynkefugl (ssp. hemprichii);SU
+11396;Sibirisk Bynkefugl, Kaukasusbynkefugl (ssp. variegatus);SU
+11397;Sibirisk Bynkefugl, Steppebynkefugl (ssp. hemprichii);SU
 11399;Sibirisk Bynkefugl;SU
 11440;Isabellastenpikker;SU
 11460;Stenpikker;Alm
@@ -798,6 +798,7 @@
 17170;Kernebider;Alm
 17330;Gul Sanger;SU
 17530;Stribet Sanger;SU
+18350;Sangspurv;SU
 18390;Hvidkronet Spurv;SU
 18400;Hvidstrubet Spurv;SU
 18420;Mørkøjet Junco;SU
@@ -823,6 +824,7 @@
 18820;Bomlærke;Alm
 18870;Rosenbrystet Kernebider;SU
 18920;[Indigofinke];SU
+19020;[Kragegrackel];SU
 19999;Småfugl sp. (Pibere, Finker, Spurve o.lign.);Alm
 24997;Burfugl sp.;Alm
 24998;Hybrid sp.;Alm
@@ -834,4 +836,5 @@
 35670;[Påfugl];Alm
 40000;[Undulat];Alm
 40010;[Nymfeparakit];Alm
+90180;Lille Skrigeørn x Stor Skrigeørn (hybrid);SU
 99999;Ny fugleart for landet;SU

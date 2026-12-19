@@ -365,6 +365,7 @@ Krage;200
 Krage, Gråkrage (ssp. cornix);200
 Krage, Sortkrage (ssp. corone);4
 Kragefugl sp.;200
+Kragegrackel;1
 Krikand;600
 Krikand x Amerikansk Krikand (hybrid);1
 Krikand x Gråand (hybrid);1
@@ -408,6 +409,7 @@ Lille Rørvagtel;1
 Lille Sejler;1
 Lille Skallesluger;3
 Lille Skrigeørn;1
+Lille Skrigeørn x Stor Skrigeørn (hybrid);1
 Lille Skrigeørn/Stor Skrigeørn;1
 Lille Stormsvale;1
 Lille Sultanhøne;1
@@ -500,6 +502,7 @@ Plettet Rørvagtel;1
 Polarlomvie;1
 Pomeransfugl;1
 Pragtfregatfugl;1
+Provencesanger;1
 Prærieløber;1
 Præriemåge;1
 Prærietrane;1
@@ -568,6 +571,7 @@ Sangdrossel;25
 Sangdrossel/Vindrossel;50
 Sanger sp.;50
 Sanglærke;50
+Sangspurv;1
 Sangsvane;150
 Sardinsk Sanger;1
 Savisanger;1
@@ -579,9 +583,9 @@ Sibirisk Allike;1
 Sibirisk Bynkefugl;1
 Sibirisk Bynkefugl (ssp. maurus);1
 Sibirisk Bynkefugl, Bjergbynkefugl (ssp. stejnegeri);1
-Sibirisk Bynkefugl, Kaukasusbynkefugl (ssp. hemprichii);1
-Sibirisk Bynkefugl, Steppebynkefugl (ssp. variegatus);1
-Sibirisk Bynkefugl/Japansk Bynkefugl;1
+Sibirisk Bynkefugl, Kaukasusbynkefugl (ssp. variegatus);1
+Sibirisk Bynkefugl, Steppebynkefugl (ssp. hemprichii);1
+Sibirisk Bynkefugl/Bjergbynkefugl;1
 Sibirisk Hjejle;1
 Sibirisk Jernspurv;1
 Sibirisk Krikand;1
@@ -608,6 +612,7 @@ Skarv, Storskarv (ssp. carbo);500
 Skeand;20
 Skeand x Blåvinget And (hybrid);1
 Skeand x Gråand (hybrid);1
+Skeand x Kaneland (hybrid);1
 Skeand x Knarand (hybrid);1
 Skestork;1
 Skovhornugle;1

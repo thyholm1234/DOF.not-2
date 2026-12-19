@@ -5,7 +5,7 @@ Agerhøne;1
 Alaskaryle;1
 Albatros sp.;1
 Alexanderparakit;1
-Alk;5
+Alk;3
 Alk, Atlantisk (ssp. islandica);1
 Alk, Nordlig (ssp. torda);1
 Alkefugl sp.;10
@@ -51,7 +51,7 @@ Bairdsryle;1
 Bartramsklire;1
 Beringhavørn;1
 Biæder;1
-Bjergand;15
+Bjergand;10
 Bjerghortulan;1
 Bjergirisk;25
 Bjerglærke;1
@@ -80,7 +80,7 @@ Blåstjert;1
 Blåvinget And;1
 Bogfinke;1000
 Bogfinke/Kvækerfinke;1000
-Bomlærke;5
+Bomlærke;1
 Bonapartemåge;1
 Braksvale sp.;1
 Bramgås;500
@@ -101,7 +101,7 @@ Brundrossel;1
 Brunhovedet Værling;1
 Brunhovedet Værling/Hætteværling;1
 Brunirisk;1
-Brushane;20
+Brushane;10
 Burfugl sp.;1
 Buskrørsanger;1
 Bynkefugl;10
@@ -138,13 +138,13 @@ Dværghejre;1
 Dværghornugle;1
 Dværglærke;1
 Dværgmåge;1
-Dværgryle;5
+Dværgryle;1
 Dværgryle/Temmincksryle;1
 Dværgrørvagtel;1
 Dværgskarv;1
 Dværgsnegås;1
 Dværgsnegås x Bramgås (hybrid);1
-Dværgterne;5
+Dværgterne;1
 Dværgtrappe;1
 Dværgværling;1
 Dværgørn;1
@@ -197,7 +197,7 @@ Grågås x Blisgås (hybrid);1
 Grågås x Bramgås (hybrid);1
 Gråmåge;1
 Gråsejler;1
-Gråsisken;20
+Gråsisken;10
 Gråsisken, Grønlandsk (ssp. rostrata);1
 Gråsisken, Hvidsisken (ssp. exilipes);1
 Gråsisken, Lille (ssp. cabaret);20
@@ -217,7 +217,7 @@ Grønsisken;100
 Grønspætte;1
 Gul Sanger;1
 Gul Vipstjert;50
-Gul Vipstjert (ssp. flava);50
+Gul Vipstjert (ssp. flava);20
 Gul Vipstjert, Almindelig x Gulhovedet (hybrid);1
 Gul Vipstjert, Gulhovedet (ssp. flavissima);1
 Gul Vipstjert, Nordlig (ssp. thunbergi);50
@@ -249,7 +249,7 @@ Halsbåndstroldand;1
 Halsbåndstroldand x Troldand (hybrid);1
 Havdykand sp. (Mergini);100
 Havesanger;10
-Havlit;10
+Havlit;5
 Havterne;25
 Havørn;1
 Hedehøg;1
@@ -343,8 +343,8 @@ Klippedue (tamdue);50
 Klippesvale;1
 Klippeværling;1
 Klireryle;1
-Klyde;20
-Knarand;10
+Klyde;15
+Knarand;20
 Knopsvane;1000
 Knortegås;50
 Knortegås x Rødhalset Gås (hybrid);1
@@ -365,6 +365,7 @@ Krage;200
 Krage, Gråkrage (ssp. cornix);200
 Krage, Sortkrage (ssp. corone);1
 Kragefugl sp.;1000
+Kragegrackel;1
 Krikand;100
 Krikand x Amerikansk Krikand (hybrid);1
 Krikand x Gråand (hybrid);1
@@ -399,7 +400,7 @@ Lille Gulben;1
 Lille Gulbug;1
 Lille Kjove;1
 Lille Kobbersneppe;50
-Lille Korsnæb;10
+Lille Korsnæb;5
 Lille Korsnæb/Stor Korsnæb;25
 Lille Lappedykker;10
 Lille Præstekrave;1
@@ -408,6 +409,7 @@ Lille Rørvagtel;1
 Lille Sejler;1
 Lille Skallesluger;10
 Lille Skrigeørn;1
+Lille Skrigeørn x Stor Skrigeørn (hybrid);1
 Lille Skrigeørn/Stor Skrigeørn;1
 Lille Stormsvale;1
 Lille Sultanhøne;1
@@ -423,7 +425,7 @@ Lundsanger;1
 Lærke sp.;50
 Lærkefalk;1
 Lærkefalk/Aftenfalk;1
-Løvsanger;50
+Løvsanger;10
 Løvsanger, Almindelig (ssp. trochilus);1
 Løvsanger, Nordlig (ssp. acredula);1
 Madeira/Kap Verde/Desertas Petrel;1
@@ -500,6 +502,7 @@ Plettet Rørvagtel;1
 Polarlomvie;1
 Pomeransfugl;1
 Pragtfregatfugl;1
+Provencesanger;1
 Prærieløber;1
 Præriemåge;1
 Prærietrane;1
@@ -568,6 +571,7 @@ Sangdrossel;50
 Sangdrossel/Vindrossel;50
 Sanger sp.;50
 Sanglærke;50
+Sangspurv;1
 Sangsvane;25
 Sardinsk Sanger;1
 Savisanger;1
@@ -579,9 +583,9 @@ Sibirisk Allike;1
 Sibirisk Bynkefugl;1
 Sibirisk Bynkefugl (ssp. maurus);1
 Sibirisk Bynkefugl, Bjergbynkefugl (ssp. stejnegeri);1
-Sibirisk Bynkefugl, Kaukasusbynkefugl (ssp. hemprichii);1
-Sibirisk Bynkefugl, Steppebynkefugl (ssp. variegatus);1
-Sibirisk Bynkefugl/Japansk Bynkefugl;1
+Sibirisk Bynkefugl, Kaukasusbynkefugl (ssp. variegatus);1
+Sibirisk Bynkefugl, Steppebynkefugl (ssp. hemprichii);1
+Sibirisk Bynkefugl/Bjergbynkefugl;1
 Sibirisk Hjejle;1
 Sibirisk Jernspurv;1
 Sibirisk Krikand;1
@@ -592,7 +596,7 @@ Sildemåge, Baltisk (ssp. fuscus);1
 Sildemåge, Britisk (ssp. graellsii);1
 Sildemåge, Nordsøsildemåge (ssp. intermedius);10
 Sildemåge, Sibirisk Måge (ssp. heuglini);1
-Silkehale;50
+Silkehale;20
 Silkehejre;1
 Sinkiangløvsanger;1
 Sisken sp.;100
@@ -608,6 +612,7 @@ Skarv, Storskarv (ssp. carbo);10
 Skeand;20
 Skeand x Blåvinget And (hybrid);1
 Skeand x Gråand (hybrid);1
+Skeand x Kaneland (hybrid);1
 Skeand x Knarand (hybrid);1
 Skestork;1
 Skovhornugle;1
@@ -663,7 +668,7 @@ Sortstrubet Bynkefugl, Atlantisk (ssp. hibernans);1
 Sortstrubet Bynkefugl, Europæisk (ssp. rubicola);1
 Sortstrubet Drossel;1
 Sortstrubet Jernspurv;1
-Sortstrubet Lom;5
+Sortstrubet Lom;1
 Sortstrubet Sanger;1
 Sortsvane;1
 Sortterne;1
@@ -686,7 +691,7 @@ Spætte sp.;10
 Stellersand;1
 Stendrossel;1
 Stenhøne;1
-Stenpikker;15
+Stenpikker;10
 Stenpikker (ssp. oenanthe);15
 Stenpikker, Grønlandsk (ssp. leucorhoa);1
 Stenvender;5
@@ -739,7 +744,7 @@ Stribet Ryle;1
 Stribet Sanger;1
 Stylteløber;1
 Stær;5000
-Sule;1
+Sule;5
 Sultanhøne;1
 Sumpmejse;10
 Sumpmejse/Fyrremejse;1
